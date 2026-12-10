@@ -9,7 +9,6 @@
 --  6. Se a turma não tiver qtd_maxima_alunos, a procedure recusa, porque não dá para checar as vagas.
 --  7. Na function, se a matrícula não existir, o retorno é NULL.
 --
--- Questão 5 é só discursiva (está no PDF).
 
 -- ============================================================
 -- QUESTÃO 1 - vw_matriculas_academicas
