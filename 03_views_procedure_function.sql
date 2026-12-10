@@ -1,6 +1,5 @@
 -- Avaliação Subjetiva 2 - Prática Avançada de Banco de Dados (MySQL 8.0+)
 -- Aluno: Lucas Ferreira | Ciências da Computação - UniAteneu
--- Premissas (detalhadas no PDF):
 --  1. O curso e a disciplina da matrícula vêm da turma (turmas.id_curso e turmas.id_disciplina).
 --  2. Turma aberta é a que tem situacao = 'Aberta', que é o valor que aparece nas turmas.
 --  3. Matrícula ativa é situacao = 'Ativo' (o banco só aceita 'Ativo' ou 'Inativo'). Só as ativas ocupam vaga.
